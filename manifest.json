@@ -1,0 +1,15 @@
+{
+"name":"e-Card",
+"short_name":"e-Card",
+"display":"standalone",
+"start_url":"index.html",
+"background_color":"#F9B233",
+"theme_color":"#F9B233",
+"icons":[
+ {
+  "src":"assets/icon.png",
+  "sizes":"512x512",
+  "type":"image/png"
+ }
+]
+}
